@@ -373,9 +373,9 @@ The project is currently under development. Individual modules will be implement
 
 ## 15. Contributors
 
-- Member 1 – AI/ML Development
-- Member 2 – Backend and Database Development
-- Member 3 – Frontend and Analytics Development
+- shadab shaikh – AI/ML Development
+- kaif shaikh– Backend and Database Development
+- aamir kaadamtodi – Frontend and Analytics Development
 
 ---
 
