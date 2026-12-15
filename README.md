@@ -347,7 +347,7 @@ The project can be enhanced with the following features:
 
 ---
 
-## 13. Privacy and Security
+## 13. Privacy and Security 
 
 Since the project processes biometric information, privacy and security are important considerations.
 
@@ -373,9 +373,9 @@ The project is currently under development. Individual modules will be implement
 
 ## 15. Contributors
 
-- shadab shaikh – AI/ML Development
-- kaif shaikh– Backend and Database Development
-- aamir kaadamtodi – Frontend and Analytics Development
+- shadab shaikh – AI/ML Development.
+- kaif shaikh– Backend and Database Development .
+- aamir kaadamtodi – Frontend and Analytics Development.
 
 ---
 
