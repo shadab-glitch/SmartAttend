@@ -1,0 +1,7 @@
+flask
+pyjwt
+mysql-connector-python
+python-dotenv
+numpy
+pandas
+requests
